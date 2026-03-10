@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <img src="images/logo.jpg" alt="Sweet Corner logo" />
+        <span>Sweet Corner</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
+          <span class="hamburger"></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#order" class="nav-link">Order</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Welcome to <span class="highlight">Sweet Corner</span></h1>
+          <p class="subtitle">Delicious cakes made with love</p>
+          <p class="hero-tagline">Browse our latest cake designs on <strong>@SweetCorner740</strong> and order your favorite in seconds.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Browse Cakes</a>
+            <a href="https://www.instagram.com/SweetCorner740" target="_blank" rel="noopener" class="btn btn-secondary">Shop via Instagram</a>
+            <a href="https://wa.me/94769925307" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="flex-shrink:0;">
+                <path fill="currentColor" d="M12.04 2a10 10 0 0 0-8.81 15.24L2 22l4.9-1.28A9.94 9.94 0 1 0 12.04 2m0 18.9a8.92 8.92 0 0 1-4.67-1.24l-.34-.2-2.91.76.78-2.85-.21-.36A8.92 8.92 0 1 1 20.97 12 8.92 8.92 0 0 1 12.04 20.9m4.93-6.64c-.27-.14-1.6-.79-1.85-.88s-.44-.14-.62.14-.71.88-.87 1.06-.32.21-.6.07a6.9 6.9 0 0 1-2.04-1.25 7.19 7.19 0 0 1-1.33-1.65c-.14-.24-.02-.37.11-.5.12-.12.27-.31.4-.46.13-.16.17-.27.25-.45.08-.18.04-.34-.02-.48-.07-.14-.62-1.5-.85-2.05-.22-.54-.45-.46-.62-.47-.16-.01-.35-.01-.54-.01s-.5.07-.76.35a3.26 3.26 0 0 0-1.1 2.57 4.92 4.92 0 0 0 1.04 2.05 11.63 11.63 0 0 0 3.3 3.51c.46.27.8.43 1.07.55.45.2.86.17 1.18.1.36-.09 1.11-.45 1.27-.89.16-.44.16-.82.11-.9-.05-.08-.18-.14-.39-.24"/>
+              </svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/logo.jpg" alt="Sweet Corner Hero" />
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section bg-soft">
+      <div class="container">
+        <header class="section-header">
+          <h2>Why Sweet Corner?</h2>
+          <p class="section-subtitle">Every celebration deserves a touch of sweetness & style.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🥐</div>
+            <h3>Handcrafted Every Day</h3>
+            <p>We bake fresh every morning using premium ingredients so each cake feels like a warm hug.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Custom Cake Designs</h3>
+            <p>From minimalist elegance to bold celebration styles, we bring your cake vision to life.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>Sweetness delivered on time—whether you pick up or get it delivered right to your door.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Our Cake Menu</h2>
+          <p class="section-subtitle">Choose your favorite slice of happiness.</p>
+        </header>
+        <div class="card-grid">
+          <article class="card">
+            <img class="card-img" src="images/chocolate.jpg" alt="Chocolate Cake" />
+            <div class="card-body">
+              <h3>Chocolate Cake</h3>
+              <p class="price">1KG-5000/=</p>
+              <p class="card-text">Rich and velvety chocolate layered with creamy ganache.</p>
+              <button class="btn btn-secondary" data-cake="Chocolate Cake">Order Now</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/strawberry.jpg" alt="Strawberry Cake" />
+            <div class="card-body">
+              <h3>Strawberry Cake</h3>
+              <p class="price">1KG-6000/=</p>
+              <p class="card-text">Fresh strawberries, soft sponge, and dreamy cream cheese frosting.</p>
+              <button class="btn btn-secondary" data-cake="Strawberry Cake">Order Now</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/butter.jpg" alt="Butter Cream Cake" />
+            <div class="card-body">
+              <h3>Butter Cream Cake</h3>
+              <p class="price">1KG-5000/=</p>
+              <p class="card-text">Light vanilla sponge with silky buttercream and sprinkles.</p>
+              <button class="btn btn-secondary" data-cake="Butter Cream Cake">Order Now</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/brownies.jpg" alt="Brownies" />
+            <div class="card-body">
+              <h3>Brownies</h3>
+              <p class="price">Small-75/=</p>
+               <p class="price">Medium-150/=</p>
+                <p class="price">Large-200/=</p>
+              <p class="card-text">Classic red velvet with smooth cream cheese frosting.</p>
+              <button class="btn btn-secondary" data-cake="Brownies">Order Now</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/costomized.jpg" alt="Birthday Special Cake" />
+            <div class="card-body">
+              <h3>Birthday Special Cake</h3>
+              <p class="price">1KG-8000/=</p>
+              <p class="card-text">Custom decorations, festive toppings, and a sprinkle of joy.</p>
+              <button class="btn btn-secondary" data-cake="Birthday Special Cake">Order Now</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="instagram" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Featured from Instagram</h2>
+          <p class="section-subtitle">Fresh cakes and latest creations from <a href="https://www.instagram.com/SweetCorner740" target="_blank" rel="noopener">@SweetCorner740</a>.</p>
+        </header>
+        <div class="insta-carousel">
+          <button class="carousel-btn prev" aria-label="Previous post"></button>
+          <div class="carousel-track">
+            <div class="carousel-item active">
+              <img src="images/insta-1.svg" alt="Instagram post 1" />
+            </div>
+            <div class="carousel-item">
+              <img src="images/insta-2.svg" alt="Instagram post 2" />
+            </div>
+            <div class="carousel-item">
+              <img src="images/insta-3.svg" alt="Instagram post 3" />
+            </div>
+          </div>
+          <button class="carousel-btn next" aria-label="Next post">›</button>
+        </div>
+        <p class="carousel-note">Update these slides with real post images by replacing the image files or integrating with the Instagram API.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>About Us</h2>
+          <p class="section-subtitle">Sweet Corner has been crafting smiles for over 5 years.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>At Sweet Corner, every cake is handcrafted with care using the finest ingredients and a pinch of love. For over 5 years, our bakery has created unforgettable desserts for birthdays, weddings, and special moments.</p>
+            <p>Our team mixes passion with precision to deliver fluffy layers, silky frostings, and delightful decorations that taste as good as they look. Whether you need a custom celebration cake or a sweet treat for yourself, we’re here to make it perfect.</p>
+            <ul class="about-bullets">
+              <li><strong>Experienced bakers:</strong> 5+ years of cake artistry</li>
+              <li><strong>Fresh ingredients:</strong> never frozen, always baked daily</li>
+              <li><strong>Custom designs:</strong> tailored for your event</li>
+              <li><strong>Fast delivery:</strong> citywide delivery & pickup</li>
+            </ul>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="about-graphic"><img src="images/logo.jpg" alt="Sweet Corner Logo" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="order" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Place an Order</h2>
+          <p class="section-subtitle">Let us bake something special just for you.</p>
+        </header>
+        <div class="order-grid">
+          <div class="order-info">
+            <h3>How it works</h3>
+            <ol>
+              <li>Choose your cake and fill out the form.</li>
+              <li>We confirm availability and customize your order.</li>
+              <li>Pick up or get it delivered fresh and sweet.</li>
+            </ol>
+            <p class="note">Need help with a custom design? Send us a message in the form and we’ll follow up right away.</p>
+          </div>
+          <form id="orderForm" class="order-form" action="submit_order.php" method="post">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" required />
+            </div>
+            <div class="form-row">
+              <label for="cakeType">Cake type</label>
+              <select id="cakeType" name="cakeType" required>
+                <option value="" disabled selected>Choose a cake</option>
+                <option>Chocolate Cake</option>
+                <option>Strawberry Cake</option>
+                <option>Butter Cream Cake</option>
+                <option>Brownies</option>
+                <option>Birthday Special Cake</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Any special requests?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Order</button>
+            <p class="form-feedback" aria-live="polite"></p>
+            <div class="sms-link" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-soft">
+      <div class="container">
+        <header class="section-header">
+          <h2>Contact Us</h2>
+          <p class="section-subtitle">We’d love to hear from you.</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card-header">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <h3>Visit us</h3>
+            </div>
+            <p>575/1<br />Pansekara Wattha,<br />Akureass Road, Nugaduwa,<br />Galle.</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-header">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <h3>Call us</h3>
+            </div>
+            <p><a href="tel:+94769925307">(076) 992 5307</a></p>
+            <p><a href="tel:+94719400356">(071) 940 0356</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-header">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <h3>Email</h3>
+            </div>
+            <p><a href="mailto:hello@sweetcorner.com">hello@sweetcorner.com</a></p>
+          </div>
+          <div class="contact-card map-card">
+            <div class="contact-card-header">
+              <span class="contact-icon" aria-hidden="true">🗺️</span>
+              <h3>Find us</h3>
+            </div>
+            <div class="map-wrapper" aria-label="Map showing Sweet Corner location">
+              <a href="https://www.google.com/maps/place/6%C2%B002'14.2%22N+80%C2%B014'47.3%22E" target="_blank" rel="noopener" title="Open Sweet Corner location in Google Maps">
+                <img src="images/map.png" alt="Map to Sweet Corner" loading="lazy" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="contact-card contact-form-card">
+            <div class="contact-card-header">
+              <span class="contact-icon" aria-hidden="true">💌</span>
+              <h3>Send us a message</h3>
+            </div>
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-row">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-row">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us how we can help" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <p class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="Sweet Corner logo" />
+        <span>Sweet Corner</span>
+      </div>
+      <div class="social">
+        <a href="https://www.instagram.com/SweetCorner740" aria-label="Instagram" class="social-link" title="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2c-2.8 0-5 2.2-5 5v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm0 2h10c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3zm5 3c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5zm0 2c1.7 0 3 1.3 3 3s-1.3 3-3 3-3-1.3-3-3 1.3-3 3-3zm4.5-1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="social-link" title="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.5-4.5-10-10-10S2 6.5 2 12c0 5 3.7 9.2 8.5 9.9v-7h-2.6v-2.9h2.6V9.6c0-2.6 1.6-4 4-4 1.2 0 2.4.2 2.4.2v2.7h-1.4c-1.4 0-1.9.9-1.9 1.8v2.2h3.2l-.5 2.9h-2.7v7C18.3 21.2 22 17 22 12z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter" class="social-link" title="Twitter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.34-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.37 8.66 8.66 0 0 1-2.74 1.05 4.3 4.3 0 0 0-7.33 3.92 12.2 12.2 0 0 1-8.84-4.48 4.3 4.3 0 0 0 1.33 5.73 4.3 4.3 0 0 1-1.95-.54v.05a4.3 4.3 0 0 0 3.45 4.21 4.3 4.3 0 0 1-1.94.07 4.3 4.3 0 0 0 4.01 2.98A8.62 8.62 0 0 1 2 18.57 12.16 12.16 0 0 0 8.29 20c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.35-.01-.53A8.4 8.4 0 0 0 22.46 6z"/></svg>
+        </a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Sweet Corner. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Firebase SDKs -->
+  <!-- Replace the config below with your own Firebase project values -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
